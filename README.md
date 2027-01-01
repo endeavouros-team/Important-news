@@ -1,4 +1,4 @@
-[![Maintenance](https://img.shields.io/maintenance/yes/2026.svg)]()
+[![Maintenance](https://img.shields.io/maintenance/yes/2027.svg)]()
 
 # EndeavourOS linux news
 
